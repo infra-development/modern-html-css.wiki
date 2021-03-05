@@ -3,6 +3,7 @@
 3. git checkout -b dev/MC-37
 
 commit new code 
+
 4. git add <file_name>
 5. git commit -m "MC-37 relevant message"
 6. git push --set-upstream origin dev/MC-37
