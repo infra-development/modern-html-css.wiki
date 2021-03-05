@@ -10,4 +10,5 @@ commit new code
 7. git checkout master
 
 Go to the github
+
 8. create pull request from **dev/MC-37 --> master**
